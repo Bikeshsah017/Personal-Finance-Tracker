@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 175" preserveAspectRatio="xMaxYMax slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#22aa99" stop-opacity="0"/>
+      <stop offset=".65" stop-color="#8ae1ba" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#7cc2a8"/>
+    </linearGradient>
+    <linearGradient id="face" x2=".3" y2="1">
+      <stop stop-color="#93e6ce"/><stop offset="1" stop-color="#277f78"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop offset=".32" stop-color="#004e49"/>
+      <stop offset=".84" stop-color="#004e49" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff2ae" stop-opacity=".32"/><stop offset="1" stop-color="#8afad7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v175H0z"/>
+  <circle cx="306" cy="55" r="85" fill="url(#glow)"/>
+  <circle cx="306" cy="55" r="20" fill="#fce7ac"/>
+  <path fill="#ccf8e0" opacity=".32" d="m246 60 44-2 18 2zm49 4 26-2 16 2zM362 36l33-3 5 3z"/>
+  <path fill="#69bcb1" d="m180 120 65-58 11 4 10-12 24 20 5-2 23 14 52-9 30-22v120H180Z"/>
+  <path fill="#318d88" d="m197 146 48-47 17-8 22-22 5 1 9-9 16 9 28 38v63Z"/>
+  <path fill="#b1e5d3" d="m256 96 28-27 5 1 9-9-3 12-10 4-1 5-6-1z"/>
+  <path fill="url(#face)" d="m205 168 38-29 24-26 18-8 9-11 11-6 13-17 6-3 12-16 9-6 7-11 5 3 7 12 11 9 7 14 18 8v94H205Z"/>
+  <path fill="#216d71" d="m352 35 5 3 7 12 11 9 7 14 18 8v55l-42-31-11-16 9 1-5-22 6 7-9-26Z"/>
+  <path fill="#cff2db" d="m286 106 19-18 13-17 6-3 12-16 9-6 7-11-5 17-7 11-1 9-3-8-6 10-13 6-5 11 1-10-12 16-3-2z"/>
+  <path fill="#98d8c4" d="m352 35 5 3 7 12 11 9 7 14-11-10-6-2-4-9 2 10z"/>
+  <path fill="#277d7a" d="m347 53-7 20-17 19-12 20 6-15 12-17-9 6 15-16 3 5zm-10 33-13 18-1 8-8 5 13-6z"/>
+  <path fill="#146663" d="m194 175 48-38 21-10 19-17 14 3 16-8 27 9 24-17 16-17 8-1 13-18v114Z"/>
+  <path fill="#095251" d="m189 175 52-18 21-17 33-3 31-14 18-2 24-14 32-5v73Z"/>
+  <path fill="#043e40" d="m255 175 44-16 34-5 26-12 21-6 20-12v51z"/>
+  <path fill="url(#fade)" d="M0 0h400v175H0z"/>
+</svg>
